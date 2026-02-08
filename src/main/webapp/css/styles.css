@@ -1,0 +1,29 @@
+.container {
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+    border: 1px solid #000000;
+    border-radius: 2rem;
+    padding: 3rem;
+    max-width: 500px;
+}
+
+.form {
+    display: flex;
+    flex-direction: column;
+}
+
+input {
+    margin-bottom: 1rem;
+}
+
+select {
+    margin-bottom: 1rem;
+}
+
+button {
+    background-color: blue;
+    color: white;
+    width: 5rem;
+    margin-top: 2rem;
+}
